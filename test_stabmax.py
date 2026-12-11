@@ -17,5 +17,9 @@ class T(unittest.TestCase):
             m.softmax([])
 
 
+    def test_rows(self):
+        rows = m.softmax_rows([[1000.0, 1000.0]])
+        self.assertAlmostEqual(rows[0][0], 0.5)
+
 if __name__ == "__main__":
     unittest.main()

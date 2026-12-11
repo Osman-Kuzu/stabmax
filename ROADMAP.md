@@ -9,7 +9,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 
 ## Later
 - [ ] Online softmax over a stream
-- [ ] Row softmax for a matrix
+- [x] Row softmax for a matrix
 
 ## Not in this repository
 - No model weights
